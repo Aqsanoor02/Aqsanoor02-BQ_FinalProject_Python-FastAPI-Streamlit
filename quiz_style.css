@@ -1,0 +1,85 @@
+/* quiz_style.css */
+
+/* Apply background to Streamlit's main container */
+[data-testid="stAppViewContainer"] {
+    background: linear-gradient(to right, #8cd7e1, #ec8fae);
+    font-family: 'Segoe UI', sans-serif;
+    padding: 2rem;
+}
+
+/* Optional: make sidebar transparent or styled */
+[data-testid="stSidebar"] {
+    background-color: rgba(228, 75, 75, 0.8);
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    font-size: 2.5em;
+    margin-top: 20px;
+    animation: fadeInDown 1s ease-in-out;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #3498db;
+    color: white;
+    border-radius: 8px;
+    padding: 0.6em 1.2em;
+    font-weight: bold;
+    border: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.stButton > button:hover {
+    background-color: #2980b9;
+    transform: scale(1.05);
+}
+
+/* Radio options */
+.stRadio > div {
+    background-color: #ffffff;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Feedback boxes */
+.stSuccess, .stError, .stWarning {
+    padding: 10px;
+    border-radius: 8px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.stSuccess {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.stError {
+    background-color: #f2eded;
+    color: #721c24;
+}
+
+.stWarning {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
